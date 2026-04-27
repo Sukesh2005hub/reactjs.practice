@@ -1,16 +1,56 @@
-# React + Vite
+# React + Vite Internship Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository documents my **React.js practice projects** built with **Vite** during internship preparation. It showcases my learnings in frontend development, Git workflow, and cloud/Docker basics.
 
-Currently, two official plugins are available:
+## 🚀 Learnings & Practice
+- ⚡ Setting up React projects with Vite for fast builds
+- 🎨 Styling with CSS (cards, layouts, responsive design)
+- 🔄 Using Git & GitHub for version control
+- 🛠 Debugging HTML/CSS issues with DevTools
+- 📦 Building reusable React components with props & state
+- ☁️ Exploring cloud computing concepts (Azure) and Docker setup
+- 🧩 Practicing clustering concepts and distributed computing basics
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📂 Project Structure
+```
+reactjs-practice/
+ ├── src/
+ │   ├── components/   # Reusable UI components
+ │   ├── pages/        # Practice pages
+ │   ├── App.jsx       # Root component
+ │   └── main.jsx      # Entry point
+ ├── public/           # Static assets
+ └── README.md         # Documentation
+```
 
-## React Compiler
+## 🛠 Setup
+```bash
+# Clone the repository
+git clone https://github.com/your-username/reactjs.practice.git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Navigate into the folder
+cd reactjs.practice
 
-## Expanding the ESLint configuration
+# Install dependencies
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Start development server
+npm run dev
+```
+
+## 📦 Build
+```bash
+npm run build
+```
+
+## ✅ Internship Highlights
+- Practiced **React component design** and styling
+- Learned **Git workflow**: init, add, commit, push
+- Debugged code in **Java, Python, and React**
+- Explored **Docker Desktop installation** for dev environments
+- Strengthened understanding of **cloud services** and **clustering**
+
+## 📜 License
+MIT
+```
+
