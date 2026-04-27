@@ -1,0 +1,18 @@
+.card {
+  background-color: rgba(191, 119, 64, 0.15); /* subtle warm tone */
+  width: fit-content;
+  height: fit-content;
+  padding: 16px 24px; /* balanced spacing */
+  
+  border: 2px solid rgba(36, 19, 190, 0.3); /* cleaner border */
+  border-radius: 20px; /* consistent rounded corners */
+  
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* soft shadow for depth */
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* smooth hover effect */
+}
+
+.card:hover {
+  transform: translateY(-4px); /* lift effect */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* stronger shadow */
+}
